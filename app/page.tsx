@@ -443,7 +443,7 @@ export default function Home() {
               Get In Touch
             </Link>
             <a
-              href="https://github.com/rishonmppaneni"
+              href="https://github.com/rishonmuppaneni"
               target="_blank"
               rel="noopener noreferrer"
               className="px-9 py-3.5 rounded-full border border-slate-600 text-white font-semibold hover:bg-slate-800 transition-all text-base"

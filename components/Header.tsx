@@ -62,7 +62,7 @@ export default function Header() {
         {/* Right side: Waveform + GitHub + Connect */}
         <div className="hidden lg:flex items-center gap-5 shrink-0">
           <a
-            href="https://github.com/rishonmppaneni"
+            href="https://github.com/rishonmuppaneni"
             target="_blank"
             rel="noopener noreferrer"
             className="text-sm font-medium text-slate-600 hover:text-sky-600 transition-colors"
@@ -124,7 +124,7 @@ export default function Header() {
                 </Link>
               ))}
               <a
-                href="https://github.com/rishonmppaneni"
+                href="https://github.com/rishonmuppaneni"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-xl font-medium text-slate-800 hover:text-sky-600 py-3 border-b border-slate-100 transition-colors"

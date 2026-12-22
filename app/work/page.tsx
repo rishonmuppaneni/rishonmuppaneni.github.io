@@ -27,7 +27,7 @@ export default function Work() {
         'Developing software pipelines to translate classified intent into communicative prompts',
       ],
       tech: ['EEG', 'Signal Processing', 'Machine Learning', 'Python', 'Embedded Systems'],
-      github: 'https://github.com/rishonmppaneni',
+      github: 'https://github.com/rishonmuppaneni',
     },
     {
       slug: 'alzheimer-cnn',
@@ -46,7 +46,7 @@ export default function Work() {
         'Evaluated accuracy, precision, and recall metrics to ensure robust feature extraction',
       ],
       tech: ['Deep Learning', 'Python', 'Computer Vision', 'Medical AI', 'PyTorch / TensorFlow'],
-      github: 'https://github.com/rishonmppaneni',
+      github: 'https://github.com/rishonmuppaneni',
     },
     {
       slug: 'communication-button',
@@ -66,7 +66,7 @@ export default function Work() {
         'Developing schematics and PCB layout for compact, rechargeable battery operation',
       ],
       tech: ['Embedded Systems', 'Hardware Design', 'PCB and Schematic development', 'User-Centered Design'],
-      github: 'https://github.com/rishonmppaneni/NeuroVoice',
+      github: 'https://github.com/rishonmuppaneni/NeuroVoice',
     },
     {
       slug: 'navigation-stick',
@@ -85,7 +85,7 @@ export default function Work() {
         'Ergonomic, lightweight form factor designed for extended outdoor navigation',
       ],
       tech: ['Sensors', 'Embedded Systems', 'Obstacle Detection', 'Assistive Tech', 'C/C++'],
-      github: 'https://github.com/rishonmppaneni',
+      github: 'https://github.com/rishonmuppaneni',
     },
     {
       slug: 'rooting-minds',

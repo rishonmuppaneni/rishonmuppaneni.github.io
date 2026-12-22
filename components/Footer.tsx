@@ -40,7 +40,7 @@ export default function Footer() {
                 </a>
               </li>
               <li>
-                <a href="https://github.com/rishonmppaneni" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">
+                <a href="https://github.com/rishonmuppaneni" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">
                   GitHub Profile ↗
                 </a>
               </li>
