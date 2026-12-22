@@ -65,7 +65,7 @@ export default function Contact() {
               </h3>
               <div className="flex flex-col gap-3">
                 <a
-                  href="https://github.com/rishonmuppaneni"
+                  href="https://github.com/rishonmppaneni"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-between text-slate-700 hover:text-sky-600 transition font-medium text-sm"
