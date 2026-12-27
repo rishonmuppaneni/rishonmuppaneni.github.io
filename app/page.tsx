@@ -231,10 +231,10 @@ export default function Home() {
               },
               {
                 image: '/images/projects/robotics-sensor.jpg',
-                title: 'Assistive Navigation Stick for Visually Impaired',
-                org: 'Robotics & Obstacle Sensing',
-                desc: 'A smart robotic navigation stick with multi-sensor obstacle detection and real-time guidance feedback to help visually impaired users move safely.',
-                tags: ['Robotics', 'Sensors', 'Assistive Tech'],
+                title: 'EyeWheels: Navigation Stick for Visually Impaired',
+                org: '2nd Place, ACSEF 2025',
+                desc: 'A robotic white cane that detects nearby objects, describes the scene out loud, and guides visually impaired users to the object they choose.',
+                tags: ['Robotics', 'Computer Vision', 'Assistive Tech'],
                 link: '/work',
                 size: 'small',
               },
@@ -365,9 +365,9 @@ export default function Home() {
                 ),
               },
               {
-                category: 'Assistive Robotics & Sensors',
-                blurb: 'Engineering real-time obstacle detection and haptic guidance for sensory assistance.',
-                skills: ['Sensor Fusion', 'Obstacle Avoidance', 'Haptic Feedback', 'Edge Microcontroller Logic'],
+                category: 'Assistive Robotics & Vision',
+                blurb: 'Combining object detection, spoken scene descriptions, and robotics to help people get around.',
+                skills: ['Object Detection', 'Raspberry Pi', 'Arduino', 'Voice Interfaces'],
                 iconBg: 'bg-indigo-50 text-indigo-600 border-indigo-200',
                 iconSvg: (
                   <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">

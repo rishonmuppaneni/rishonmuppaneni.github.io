@@ -60,7 +60,7 @@ export default function About() {
               My research focuses on building hardware and intelligence that bridge communication and perception gaps. Currently, I am designing an EEG wearable headset that captures brain signals from neurodiverse children and applies machine learning to classify their intentions — offering non-verbal children a novel channel to communicate their needs and feelings.
             </p>
             <p>
-              In healthcare AI, I built and trained a convolutional neural network (CNN) model to classify different stages of dementia leading to Alzheimer's Disease using MRI brain scans, finding structural differences across layers to aid in accessible screening. I have also engineered communication button devices and robotic assistive navigation sticks with obstacle detection sensors.
+              In healthcare AI, I built and trained a convolutional neural network (CNN) model to classify different stages of dementia leading to Alzheimer's Disease using MRI brain scans, finding structural differences across layers to aid in accessible screening. I have also engineered communication button devices and EyeWheels, a robotic white cane that detects objects, describes the scene out loud, and guides visually impaired users.
             </p>
           </SectionCard>
 
