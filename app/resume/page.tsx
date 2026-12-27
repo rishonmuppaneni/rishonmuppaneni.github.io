@@ -75,7 +75,7 @@ const sections: ResumeSection[] = [
         meta: '2024–2025 · Mentor: Atul Dubey',
         bullets: [
           'Built a camera-equipped robotic prototype with a mounted white cane that detects obstacles, combining object detection, spoken scene descriptions, and navigation commands for visually impaired users',
-          'Fine-tuned a pretrained YOLOv11s model on a public Kaggle dataset and deployed it on a Raspberry Pi; 2nd Place, ACSEF 2025',
+          'Fine-tuned a pretrained YOLOv11s model on a public Roboflow dataset and deployed it on a Raspberry Pi; 2nd Place, ACSEF 2025',
         ],
       },
     ],
