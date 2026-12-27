@@ -46,7 +46,7 @@ export default function Work() {
         'Evaluated accuracy, precision, and recall metrics to ensure robust feature extraction',
       ],
       tech: ['Deep Learning', 'Python', 'Computer Vision', 'Medical AI', 'PyTorch / TensorFlow'],
-      github: 'https://github.com/rishonmuppaneni',
+      github: 'https://github.com/rishonmuppaneni/Alzheimers-MRI-Classifier',
     },
     {
       slug: 'communication-button',
